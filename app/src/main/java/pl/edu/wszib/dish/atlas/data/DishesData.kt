@@ -1,5 +1,7 @@
 package pl.edu.wszib.dish.atlas.data
 
+import pl.edu.wszib.dish.atlas.R
+
 val dishes = listOf(
     Dish(
         id = 1,
@@ -7,7 +9,7 @@ val dishes = listOf(
         description = "Klasyczna włoska pizza z sosem pomidorowym, mozzarella i świeżą bazylią. Symbol włoskiej kuchni.",
         countryOfOrigin = "Włochy",
         mainIngredients = "Ciasto, sos pomidorowy, mozzarella, bazylia",
-        imageUrl = "https://example.com/pizza.png"
+        imageResId = R.drawable.pizza
     ),
     Dish(
         id = 2,
@@ -15,7 +17,7 @@ val dishes = listOf(
         description = "Japońska potrawa składająca się z gotowanego ryżu zaprawionego octem ryżowym oraz różnych dodatków. Popularne na całym świecie.",
         countryOfOrigin = "Japonia",
         mainIngredients = "Ryż, surowa ryba, wodorosty nori",
-        imageUrl = "https://example.com/sushi.png"
+        imageResId = R.drawable.sushi
     ),
     Dish(
         id = 3,
@@ -23,6 +25,6 @@ val dishes = listOf(
         description = "Tradycyjne polskie pierogi z farszem z ziemniaków, białego sera i cebuli. Podawane często ze śmietaną.",
         countryOfOrigin = "Polska",
         mainIngredients = "Mąka, ziemniaki, twaróg, cebula",
-        imageUrl = "https://example.com/pierogi.png"
+        imageResId = R.drawable.pierogi
     )
 )
