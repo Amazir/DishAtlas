@@ -60,13 +60,7 @@ fun DishDetailScreen(dishId: Int, navController: NavController) {
                 Text(text = "Opis", style = MaterialTheme.typography.titleMedium)
                 Text(text = dish.description)
             }
-            Divider(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 8.dp),
-                thickness = 1.dp,
-                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f)
-            )
+            CustomDivider()
 
             Column(
                 modifier = Modifier.fillMaxWidth(),
@@ -75,13 +69,7 @@ fun DishDetailScreen(dishId: Int, navController: NavController) {
                 Text(text = "Kraj pochodzenia", style = MaterialTheme.typography.titleMedium)
                 Text(text = dish.countryOfOrigin)
             }
-            Divider(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 8.dp),
-                thickness = 1.dp,
-                color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f)
-            )
+            CustomDivider()
 
             Column(
                 modifier = Modifier.fillMaxWidth(),
@@ -92,4 +80,15 @@ fun DishDetailScreen(dishId: Int, navController: NavController) {
             }
         }
     }
+}
+
+@Composable
+fun CustomDivider() {
+    Divider(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(vertical = 8.dp),
+        thickness = 1.dp,
+        color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f)
+    )
 }
